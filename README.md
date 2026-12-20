@@ -2,15 +2,15 @@
 
 # PhonePC · 폰PC
 
-**One app, a whole desktop — 100+ built-in apps that work on your own device, even offline.**
-**앱 하나로 데스크톱 전체를 — 100개가 넘는 내장 앱을 내 기기 안에서, 인터넷 없이도.**
+**One app, a whole workspace — 130+ built-in apps that work on your own device, even offline.**
+**앱 하나로 작업공간 전체를 — 130여 개의 내장 앱을 내 기기 안에서, 인터넷 없이도.**
 
 [![Latest release](https://img.shields.io/github/v/release/UWorld-Group/phonepc?label=Windows%20%7C%20macOS&logo=github&color=0a7bbd)](https://github.com/UWorld-Group/phonepc/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/UWorld-Group/phonepc/total?label=downloads&color=2ea043)](https://github.com/UWorld-Group/phonepc/releases)
 
 | Windows | macOS | Android | iPhone · iPad |
 |:---:|:---:|:---:|:---:|
-| [**Download**](https://github.com/UWorld-Group/phonepc/releases/latest) · [Microsoft Store](https://apps.microsoft.com/detail/XPFFBC24DTK671) | [**DMG**](https://github.com/UWorld-Group/phonepc/releases/latest) (Apple silicon) | [Google Play](https://play.google.com/store/apps/details?id=com.DRSP.phonepc) (+ Wear OS) | Coming soon · App Store 출시 준비 중 |
+| [**Download**](https://github.com/UWorld-Group/phonepc/releases/latest) | [**DMG**](https://github.com/UWorld-Group/phonepc/releases/latest) (Apple silicon) | [Google Play](https://play.google.com/store/apps/details?id=com.DRSP.phonepc) (+ Wear OS) | [App Store](https://apps.apple.com/app/id6477324204) |
 
 </div>
 
@@ -31,87 +31,47 @@
 
 ---
 
-## Why PhonePC · 왜 PhonePC인가
+## About PhonePC · 앱 소개
 
-Most of us juggle dozens of small apps — a note app here, a PDF viewer there, a separate tool for every job — each with its own account, ads and subscription. **PhonePC puts a complete, consistent workspace into one app**: office documents, business tools, media, music, games, developer utilities and on-device AI, all designed to work together and all running on your own computer.
+**Your device becomes a complete workspace.** Open windows, switch from a taskbar and keep everything in one place. PhonePC is an all-in-one workspace with 129 built-in apps — documents, AI, video and music, meetings and shop management. No extra installs, no sign-up, no ads.
 
-PhonePC was built **on-device first**. Your files stay on your computer, most apps work without an internet connection, and there are no ads and no third-party analytics. When you do want to connect — your own cloud drive, your own server, or another of your devices — you choose it, and it stays under your control.
+**내 기기가 하나의 완전한 작업공간이 됩니다.** 창을 띄우고, 작업표시줄에서 전환하고, 모든 일을 한곳에서 하세요. PhonePC는 문서·AI·영상·음악·회의·매장 관리까지 129개의 앱을 처음부터 담은 올인원 작업공간입니다. 따로 설치할 것도, 가입할 것도, 광고도 없습니다.
 
-The same PhonePC runs on **Windows, macOS, Android, iPhone and iPad** with the same apps and the same look, so you can start on one device and continue on another.
+- 🖥️ **One app, four screens · 하나의 앱, 네 가지 화면** — PC mode with resizable windows and a taskbar, Split mode for two apps side by side, TV mode for the big screen and the familiar Phone mode. Every app remembers its window size and position.
+  창과 작업표시줄의 **PC 모드**, 두 앱을 나란히 쓰는 **분할 모드**, 큰 화면용 **TV 모드**, 익숙한 **폰 모드**. 앱마다 창 크기와 위치를 기억합니다.
+- 🤖 **AI that runs on your device · 기기 안에서 도는 AI** — Download the AI model you choose and chat, summarize, translate and draw, even offline; your conversations stay on your device. AI Assistant opens apps by voice and reminds you of plans and to-dos; AI Talk and AI Creator let several AIs debate and write together; AI Lens reads and explains what the camera sees; AI Shopping compares prices. A commercial AI with your own key is optional.
+  내가 고른 AI 모델을 기기에 받아 인터넷 없이도 대화·요약·번역·그림을 만들고, 대화는 기기 밖으로 나가지 않습니다. 말 한마디로 앱을 여는 **AI 비서**, 여러 AI가 함께 토론하고 글을 쓰는 **AI 수다·AI 크리에이터**, 카메라로 비추면 읽고 설명하는 **AI 렌즈**, 가격을 비교하는 **AI 쇼핑**. 내 키로 상용 AI를 연결하는 것은 선택입니다.
+- 📄 **Office and shop tools · 오피스와 매장** — Documents, sheets and slides, PDF editing, scan to text and e-signatures; for small businesses, kiosk ordering, parking, customer, HR, production and inventory management, camera vision inspection and a website builder.
+  문서·표·발표, PDF 편집, 스캔해서 글자로, 전자 서명. 작은 가게와 회사를 위한 키오스크 주문, 주차장 관리, 고객·인사·생산·재고 관리, 카메라 비전 검사, 홈페이지 제작.
+- 🎬 **Creator studio · 크리에이터 스튜디오** — Subtitles, text and color filters for video, background cutout, webtoon, cover and novel writing, beats, piano, guitar and drums. Schedule finished videos to many social platforms with Platform Upload and track their views in one place.
+  영상 자막·글자·색 필터, 사진 배경 지우기, 웹툰·표지·소설 쓰기, 비트 만들기와 피아노·기타·드럼 연주. 완성한 영상은 **플랫폼 업로드**로 여러 SNS에 예약 게시하고 조회수까지 한곳에서.
+- 🔗 **All your devices as one · 내 기기를 하나로** — Pair the phones, tablets and computers on your account to share files, clipboard and settings; hold video meetings on the same Wi-Fi with no server or sign-up, and see and control your PC from your phone.
+  같은 계정의 폰·태블릿·컴퓨터를 페어링해 파일·클립보드·설정을 주고받고, 서버도 가입도 없이 같은 Wi-Fi에서 화상 회의를 열고, 내 PC 화면을 폰에서 보고 조작하세요.
+- 🔒 **Why people trust it · 믿고 쓰는 이유** — No ads, start without signing up, most features work offline, settings and personal data are stored encrypted on your device, 35 languages.
+  광고 없음, 가입 없이 바로 시작, 대부분 오프라인 동작, 설정과 개인 데이터는 기기 안에 암호화 저장, 35개 언어.
 
-수많은 작은 앱을 따로 깔고, 앱마다 계정·광고·구독을 관리하느라 지치셨나요? **PhonePC는 하나의 앱 안에 일관된 작업 공간 전체를 담았습니다.** 오피스 문서, 업무 도구, 미디어, 음악, 게임, 개발 도구, 온디바이스 AI까지 서로 연결되어 동작하며, 모두 내 컴퓨터 안에서 실행됩니다.
+## All 129 apps (Windows · macOS) · 들어 있는 앱 129개 전체 목록
 
-PhonePC는 **처음부터 기기 안에서 동작하도록** 만들었습니다. 파일은 내 컴퓨터에 남고, 대부분의 앱은 인터넷 없이도 쓸 수 있으며, 광고와 외부 분석 도구가 없습니다. 클라우드 드라이브·내 서버·내 다른 기기와 연결할 때도 연결 대상은 사용자가 직접 고릅니다.
-
-**Windows·macOS·Android·iPhone·iPad**에서 같은 앱과 같은 화면으로 동작하므로, 한 기기에서 시작한 작업을 다른 기기에서 이어 갈 수 있습니다.
-
-## Features · 주요 기능
-
-### 🖥️ Four modes on one screen · 네 가지 화면 모드
-- **PC mode** — A desktop with a taskbar, Start menu and resizable, snappable windows. Run several built-in apps side by side.
-  작업 표시줄·시작 메뉴·크기 조절과 정렬이 되는 창을 갖춘 데스크톱. 여러 내장 앱을 나란히 실행합니다.
-- **Split mode** — Two apps side by side, each with its own navigation.
-  두 앱을 좌우로 나눠 각각 독립적으로 사용합니다.
-- **TV mode** — A 10-foot, remote-friendly interface for media and the streams you add yourself.
-  리모컨으로도 다루기 쉬운 큰 화면 인터페이스로, 미디어와 직접 추가한 방송을 봅니다.
-- **Phone mode** — A familiar home screen with folders, search and a dock. Switch modes at any time.
-  폴더·검색·독이 있는 익숙한 홈 화면. 언제든 모드를 바꿀 수 있습니다.
-
-### 📄 Office & documents · 오피스와 문서
-- Word processor, spreadsheet with formulas, presentations, Markdown, PDF viewer with pen, highlighter and eraser, handwriting notes and a document scanner.
-  문서 편집기, 수식이 되는 스프레드시트, 프레젠테이션, 마크다운, 펜·형광펜·지우개 필기가 되는 PDF 뷰어, 손글씨 노트, 문서 스캐너.
-- Export to common formats (DOCX, XLSX, PPTX, PDF, HTML, Markdown and plain text), and print.
-  DOCX·XLSX·PPTX·PDF·HTML·마크다운·텍스트 등 흔히 쓰는 형식으로 내보내고 인쇄할 수 있습니다.
-
-### 🏭 Business suite · 업무 도구
-- ERP, MES, SCM, CRM with business cards, quotations and invoices, kiosk and kitchen display, inventory and approvals — sharing one set of master data.
-  ERP·MES·SCM·명함 연동 CRM·견적서·청구서·키오스크와 주방 화면·재고·결재가 하나의 기준 정보를 함께 씁니다.
-- QR and barcode scanning to cut down manual typing; optional connection to your own database server.
-  QR·바코드 스캔으로 손 입력을 줄이고, 원하면 내 데이터베이스 서버와 연결할 수 있습니다.
-
-### 🤖 On-device AI · 기기 안에서 실행되는 AI
-- Download the open models you choose and run them on your own computer: AI chat, summarizing, translation, text recognition (OCR), image tools and more.
-  원하는 공개 모델을 내려받아 내 컴퓨터에서 직접 실행합니다. AI 채팅, 요약, 번역, 글자 인식(OCR), 이미지 도구 등.
-- Your prompts and documents are processed locally; connecting a commercial AI service with your own key is optional.
-  입력과 문서는 기기 안에서 처리되며, 상용 AI 서비스 연결(본인 키 사용)은 선택 사항입니다.
-
-### 🎬 Media & music · 미디어와 음악
-- Hardware-accelerated video player, music player, photo viewer, audio and video editing, screen recording.
-  하드웨어 가속 동영상 플레이어, 음악 플레이어, 사진 보기, 오디오·영상 편집, 화면 녹화.
-- Piano, organ, synth and 18 string instruments with live sheet music and tablature, recording and practice modes.
-  피아노·오르간·신스와 18가지 현악기, 실시간 악보·타브 악보, 녹음과 연습 모드.
-
-### 🎮 Game Center · 게임 센터
-- A collection of classic games built into PhonePC — board games such as Omok, Go, Janggi, Chess and Othello, plus puzzles — with stages, records and play with a friend nearby.
-  오목·바둑·장기·체스·오델로 같은 보드게임과 퍼즐 등 PhonePC에 내장된 게임 모음. 스테이지·기록, 가까운 친구와 함께하기를 지원합니다.
-
-### 🔗 Your devices, connected · 내 기기 연결
-- Pair your own Windows, Mac, Android and iOS devices (with your free PhonePC account) to send files, share the clipboard and back up photos and videos to your own computer — directly between your devices.
-  (무료 PhonePC 계정으로) 내 Windows·Mac·Android·iOS 기기를 페어링해 파일 보내기·클립보드 공유·사진과 영상 백업을 기기끼리 직접 주고받습니다.
-- Built-in LAN chat, video calls, file sharing and screen casting — no outside server required.
-  외부 서버 없이 LAN 채팅·영상 통화·파일 공유·화면 송출을 제공합니다.
-
-### ⌚ Watch & smart glasses · 워치와 스마트 안경
-- **Watch** — Manage a Wear OS watch (Galaxy Watch) or an Apple Watch from PhonePC: watch faces and complications, notification rules, voice dictation, a camera remote and on-wrist AI answers that are worked out on your phone.
-  **워치** — Wear OS 워치(갤럭시 워치)나 Apple Watch를 PhonePC에서 관리합니다. 시계 화면·컴플리케이션, 알림 규칙, 음성 받아쓰기, 카메라 리모컨, 폰에서 처리한 AI 답변을 손목에서 받습니다.
-- **Smart glasses** — Live captions, "ask about what I see", scene description and today's log for smart glasses. On Android, Android XR glasses are supported out of the box; a try-out mode works without any glasses.
-  **스마트 안경** — 실시간 자막, 보이는 것 묻기, 장면 설명, 오늘 기록. Android에서는 Android XR 안경을 바로 지원하며, 안경이 없어도 체험 모드로 써 볼 수 있습니다.
-
-### 🛠️ Developer & network tools · 개발·네트워크 도구
-- SSH terminal and SFTP with tabs, remote desktop (VNC), JSON/Base64/hash tools, a local web server, colour tools and system information.
-  탭이 있는 SSH 터미널과 SFTP, 원격 데스크톱(VNC), JSON·Base64·해시 도구, 로컬 웹 서버, 색상 도구, 시스템 정보.
-- Connect to Google Drive, your own NAS or server when you choose to.
-  원할 때 Google Drive·내 NAS·내 서버에 연결할 수 있습니다.
-
-### 🌍 35 languages · 35개 언어
-- The whole interface is available in 35 languages, including right-to-left languages such as Arabic and Hebrew.
-  아랍어·히브리어 같은 오른쪽→왼쪽 언어를 포함해 35개 언어로 사용할 수 있습니다.
-
-### 🔒 Private by design · 개인정보 보호
-- No account required to start, no ads, no third-party analytics. What you create is saved on your own computer (on Windows in `Documents\PhonePC`).
-  시작할 때 계정이 필요 없고, 광고와 외부 분석 도구가 없습니다. 만든 파일은 내 컴퓨터에 저장됩니다(Windows는 `문서\PhonePC` 폴더).
-
----
+- **AI** — AI Assistant, AI Chat, AI Talk, AI Creator, AI Art, AI Style, AI Lens, AI Shopping, AI Voice Memo, Voice Reader, Translator, AI Model Hub, AI Indexing, Neural Lab, AI Control  
+  AI 비서 · AI 챗 · AI 수다 · AI 크리에이터 · AI 아트 · AI 스타일 · AI 렌즈 · AI 쇼핑 · 음성 메모 · 음성 읽기 · 번역기 · AI 모델 허브 · AI 인덱싱 · 뉴럴 랩 · AI 대리 조작
+- **Office & documents · 오피스·문서** — UWord, UCell, UShow, Document Editor, PDF Tools, Doc Compare, Scanner, Signature, Print, Mail, Calendar, To-do, Mind Map & Board, Handwriting, Data Analysis, Timetable, Flashcards, eBooks, Archive  
+  유워드 · 유셀 · 유쇼 · 문서편집기 · PDF · 문서 비교 · 스캐너 · 서명 · 인쇄 · 메일 · 캘린더 · 할 일 · 마인드맵·보드 · 필기 노트 · 데이터 분석 · 시간표 · 암기 카드 · 전자책 · 압축
+- **Business & shop · 비즈니스·매장** — ERP, MES, HR, Customer Manager, Students & Grades, Kiosk, Parking Manager, Vision Inspection, Vision Sorting, Site Builder, CCTV, Secure Vault, Antivirus  
+  ERP · MES · 인사 관리 · 고객관리 · 학생·성적 관리 · 키오스크 · 주차장 관리 · 비전 검사 · 비전 분류 · 홈페이지 제작 · CCTV · 보안 금고 · 안티바이러스
+- **Creator studio · 크리에이터 스튜디오** — Studio, Video Editor, Image Editor, Subtitle Editor, Sound Editor, Composition Editor, Cover Editor, Webtoon Editor, Novel & Script Editor, UWMX Editor, Background Cutout, Fashion Camera, Photo Date Fix, CAD Studio, Interior, Color Tools  
+  스튜디오 · 영상 편집기 · 이미지 편집기 · 자막 편집기 · 소리 편집기 · 작곡 편집기 · 커버 편집기 · 웹툰만화 편집기 · 소설·시나리오 편집기 · UWMX 편집기 · 누끼 · 패션 카메라 · 이미지 날짜변경 · CAD 스튜디오 · 인테리어 · 색상 도구
+- **Music · 음악** — Music Studio, Beat Maker, DJ Mixer, Piano, Guitar & Strings, Drums & Percussion, Metronome, Sheet Music, Stem Splitter, Sleep Sounds  
+  뮤직 스튜디오 · 비트 메이커 · DJ 믹서 · 피아노 · 기타·현악기 · 드럼·타악기 · 메트로놈 · 악보 도구 · 음원 분리 · 수면 소리
+- **Media & broadcasting · 미디어·방송** — Media Player, Media Diary, Media Server, Screen Recorder, Screen Cast, Screen Broadcast, Broadcast Center, Live Stream, Radio, TV Broadcast, TV Remote, Platform Upload  
+  미디어 플레이어 · 미디어 다이어리 · 미디어 서버 · 화면 녹화 · 화면 송출 · 화면 방송 · 방송 센터 · 라이브 방송 · 라디오 · TV 방송 · TV 리모컨 · 플랫폼 업로드
+- **Connect & cloud · 연결·클라우드** — Pairing, Watch, Video Meeting, Remote Viewer, Terminal Desk, ShareBridge, Cloud, Clipboard, Network Tools, Community, Plaza, Remote Host, VPN (Windows)  
+  페어링 · 워치 · 화상 회의 · 리모트 뷰어 · 터미널 데스크 · 공유 브릿지 · 클라우드 · 클립보드 · 네트워크 도구 · 커뮤니티 · 플라자 · 리모트 호스트 · VPN (Windows 전용)
+- **Developer · 개발** — Dev Tools, REST Tools, UWorld Benchmark  
+  개발 도구 · REST 도구 · 유월드 벤치마크
+- **Everyday utilities · 생활·유틸리티** — Browser, File Explorer, Duplicate Cleaner, Trash, Recovery, Calculators, Financial Calc, Split Bill, Expenses, Car Log, Meal Planner, Pedometer, Weather, Clock, Alarm, Unit Converter, QR Code, Measure, Sound Meter, Magnifier, Morse Code, Vision Test, Stethoscope, News  
+  브라우저 · 파일 탐색기 · 중복 정리 · 휴지통 · 복구 · 계산기 · 재무 계산 · 더치페이 · 가계부 · 차계부 · 식단관리 · 만보기 · 날씨 · 시계 · 알람 · 단위 변환 · QR 코드 · 측정 도구 · 소음 측정 · 돋보기 · 모스부호 · 시력 검사 · 청진기 · 뉴스
+- **Games & rewards · 게임·리워드** — Game Center, Retro Games, Rewards, UWorld  
+  게임 센터 · 레트로 게임 · 리워드 · 유월드
 
 ## Install · 설치 안내
 
@@ -132,8 +92,6 @@ Windows 10 / 11 (64비트), 저장 공간 약 1GB. 인터넷은 온라인 기능
    Get-FileHash .\PhonePC-<version>-windows-x64-setup.exe -Algorithm SHA256
    ```
 
-You can also install PhonePC from the [Microsoft Store](https://apps.microsoft.com/detail/XPFFBC24DTK671).
-[Microsoft Store](https://apps.microsoft.com/detail/XPFFBC24DTK671)에서도 설치할 수 있습니다.
 
 ### macOS (DMG)
 
@@ -154,7 +112,7 @@ macOS 14(Sonoma) 이상, **Apple 실리콘**(M1 이상) Mac.
 ### Android · iPhone · iPad
 - Android (phones, tablets, foldables) and Wear OS watches: [Google Play](https://play.google.com/store/apps/details?id=com.DRSP.phonepc)
   Android(폰·태블릿·폴더블)와 Wear OS 워치: Google Play
-- iPhone · iPad: coming soon on the App Store · App Store 출시 준비 중
+- iPhone · iPad: [App Store](https://apps.apple.com/app/id6477324204)
 
 ---
 
